@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Batalha de Chutes no Assento</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Orbitron', sans-serif;
+      background: linear-gradient(135deg, #0a0a0a, #1c1c1c);
+      color: #fff;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      background: linear-gradient(90deg, #ff0000, #00ff00);
+      animation: glow 3s infinite alternate;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      text-shadow: 0 0 15px #fff;
+    }
+
+    @keyframes glow {
+      from { filter: drop-shadow(0 0 5px #ff0000); }
+      to { filter: drop-shadow(0 0 15px #00ff00); }
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      padding: 1rem;
+    }
+
+    .player {
+      border-radius: 15px;
+      padding: 1.5rem;
+      box-shadow: 0 0 20px rgba(255,255,255,0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .player:hover {
+      transform: scale(1.05);
+    }
+
+    .vermelho {
+      background: radial-gradient(circle, #ff0000, #800000);
+    }
+
+    .verde {
+      background: radial-gradient(circle, #00ff00, #006400);
+    }
+
+    img {
+      max-width: 120px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      text-align: center;
+      text-shadow: 0 0 10px #000;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      margin: 0.5rem 0;
+      font-size: 1.1rem;
+    }
+
+    .battle-info {
+      background: #111;
+      padding: 2rem;
+      border-radius: 15px;
+      margin: 2rem 1rem;
+      box-shadow: 0 0 20px #ffcc00;
+    }
+
+    .battle-info h2 {
+      text-align: center;
+      color: #ffcc00;
+      text-shadow: 0 0 15px #ffcc00;
+    }
+
+    .battle-info p {
+      text-align: center;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .scoreboard {
+      text-align: center;
+      margin: 2rem 0;
+    }
+
+    .score {
+      font-size: 2rem;
+      color: #ffcc00;
+      text-shadow: 0 0 20px #ffcc00;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 1rem;
+      padding: 1rem 2rem;
+      font-size: 1.2rem;
+      color: #fff;
+      background: transparent;
+      border: 2px solid #ffcc00;
+      border-radius: 10px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ffcc00;
+      color: #000;
+      box-shadow: 0 0 20px #ffcc00;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        flex-direction: row;
+        justify-content: space-around;
+      }
+      .player {
+        width: 45%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>⚡ Batalha de Chutes no Assento ⚡</h1>
+    <p>Yasminn 🔴 vs 🟢 Mike</p>
+  </header>
+
+  <div class="battle-info">
+    <h2>📜 Regras da Batalha</h2>
+    <p>
+      O desafio é simples: quem conseguir dar mais <strong>chutes no assento</strong> do adversário 
+      enquanto ele está sentado vence a rodada. Cada chute conta como <strong>1 ponto</strong>. 
+      O placar será atualizado em tempo real e o campeão ganhará o título de 
+      <em>Rei dos Chutes</em> 👑.
+    </p>
+  </div>
+
+  <div class="scoreboard">
+    <p class="score">Yasminn 🔴 0 x 0 🟢 Mike</p>
+    <button class="btn">+1 Yasminn</button>
+    <button class="btn">+1 Mike</button>
+  </div>
+
+  <div class="container">
+    <!-- Yasminn -->
+    <div class="player vermelho">
+      <h2>Yasminn (Vermelho)</h2>
+      <img src="yasminn-foto.jpg" alt="Foto Yasminn">
+      <ul>
+        <li>📚 Ler livros antirracistas</li>
+        <li>🌲 Viajar pela floresta</li>
+        <li>⚽ Flamengo</li>
+        <li>🎵 Música</li>
+        <li>🎮 Roblox</li>
+      </ul>
+    </div>
+
+    <!-- Mike -->
+    <div class="player verde">
+      <h2>Mike (Verde)</h2>
+      <img src="foto-mike.jpg" alt="Foto Mike">
+      <ul>
+        <li>📖 Estudar e biblioteca</li>
+        <li>⚽ Corinthians</li>
+        <li>🎮 Brawl Stars</li>
+        <li>🛒 Amazon</li>
+        <li>📹 Fazer vídeos</li>
+        <li>🌍 Espanhol, português e inglês</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
